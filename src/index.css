@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+@font-face { font-family: "STIX"; src: url("./fonts/stix.woff2") format("woff2"); font-weight: 400 700; font-display: swap; }
+@font-face { font-family: "STIX"; src: url("./fonts/stix-it.woff2") format("woff2"); font-weight: 400 700; font-style: italic; font-display: swap; }
+@font-face { font-family: "LMMono"; src: url("./fonts/lmmono.otf") format("opentype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "LMMono"; src: url("./fonts/lmmono-bold.otf") format("opentype"); font-weight: 700; font-display: swap; }
+
+@theme {
+  --font-serif: "STIX", "Times New Roman", serif;
+  --font-mono: "LMMono", ui-monospace, monospace;
+  --color-paper: #f6f5f0;
+  --color-paper2: #efede5;
+  --color-rule: #dcd9ce;
+  --color-ink: #16150f;
+  --color-ink2: #0d0c08;
+  --color-gray: #56544c;
+  --color-gray2: #86837a;
+  --color-bronze: #8a5a24;
+  --color-ember: #a15c10;
+  --color-flag: #b3261e;
+}
+
+html { background: var(--color-paper); color: var(--color-ink); -webkit-font-smoothing: antialiased; }
+body { font-family: var(--font-serif); overflow-x: hidden; }
+::selection { background: #a15c1033; }
+
+.kin { font-weight: 700; letter-spacing: -0.05em; line-height: 0.95; }
+.mono { font-family: var(--font-mono); letter-spacing: 0.02em; }
+.grid-bg { background-image: linear-gradient(#16150f0a 1px, transparent 1px), linear-gradient(90deg, #16150f0a 1px, transparent 1px); background-size: 64px 64px; }
+
+.btn { display: inline-flex; align-items: center; gap: .55rem; padding: .8rem 1.15rem; font-family: var(--font-mono); font-size: 14px; letter-spacing: .04em; text-transform: uppercase; border: 1px solid var(--color-ink); transition: transform .2s, background .2s, color .2s; }
+.btn:hover { transform: translateY(-1px); }
+
+@keyframes marq { to { transform: translateX(-50%); } }
+.marq { animation: marq 80s linear infinite; }
+.marq:hover { animation-play-state: paused; }
+@keyframes blink { 0%,100% { opacity: 1 } 50% { opacity: 0 } }
+.caret { animation: blink 1s steps(1) infinite; }
+@keyframes pulse2 { 0%,100% { opacity: 1 } 50% { opacity: .3 } }
+.blip { animation: pulse2 1.6s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .marq, .caret, .blip { animation: none; } }

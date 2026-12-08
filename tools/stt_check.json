@@ -1,0 +1,342 @@
+{
+ "slug": "speech-to-text-benchmark-by-coval",
+ "checked": "2026-12-08 02:30 UTC",
+ "last_synced": "2026-11-06T13:29:29.717Z",
+ "sync_status": "PARTIAL",
+ "min_samples": 1000,
+ "typical_samples": 6381,
+ "rows": [
+  {
+   "provider": "together",
+   "model": "whisper-large-v3",
+   "rank": 1,
+   "latency_p50": 0,
+   "latency_p95": 0,
+   "wer": 25,
+   "samples": 1
+  },
+  {
+   "provider": "baseten",
+   "model": "qwen3-asr-1.7b",
+   "rank": 2,
+   "latency_p50": 20.618521000054457,
+   "latency_p95": 112.8980849998098,
+   "wer": 2.770390718606622,
+   "samples": 3191
+  },
+  {
+   "provider": "reson8",
+   "model": "realtime-global",
+   "rank": 3,
+   "latency_p50": 43.21684749999588,
+   "latency_p95": 121.93122564989575,
+   "wer": 2.1215490769310072,
+   "samples": 6384
+  },
+  {
+   "provider": "soniox",
+   "model": "stt-rt-v5",
+   "rank": 4,
+   "latency_p50": 48.721971999961866,
+   "latency_p95": 98.1070958000203,
+   "wer": 4.433479397577052,
+   "samples": 6383
+  },
+  {
+   "provider": "nari",
+   "model": "qwen3-asr-fast",
+   "rank": 5,
+   "latency_p50": 49.13132950001753,
+   "latency_p95": 75.0692581499705,
+   "wer": 2.516255881941427,
+   "samples": 6384
+  },
+  {
+   "provider": "soniox",
+   "model": "stt-rt-v6",
+   "rank": 6,
+   "latency_p50": 53.78991700025715,
+   "latency_p95": 98.40704800000486,
+   "wer": 3.728250317377343,
+   "samples": 2543
+  },
+  {
+   "provider": "inworld",
+   "model": "inworld-stt-1",
+   "rank": 7,
+   "latency_p50": 67.00214750002908,
+   "latency_p95": 112.94207004999366,
+   "wer": 4.737462257898225,
+   "samples": 6384
+  },
+  {
+   "provider": "deepgram",
+   "model": "nova-3",
+   "rank": 8,
+   "latency_p50": 91.15265499985448,
+   "latency_p95": 139.07882330001155,
+   "wer": 5.126996287347516,
+   "samples": 6380
+  },
+  {
+   "provider": "deepgram",
+   "model": "nova-2",
+   "rank": 9,
+   "latency_p50": 91.99719899995706,
+   "latency_p95": 143.0425755000102,
+   "wer": 6.65404561258766,
+   "samples": 6371
+  },
+  {
+   "provider": "assemblyai",
+   "model": "universal-3.5-pro",
+   "rank": 10,
+   "latency_p50": 93.68431600001692,
+   "latency_p95": 153.97456199999039,
+   "wer": 2.30493841711356,
+   "samples": 6381
+  },
+  {
+   "provider": "assemblyai",
+   "model": "universal-3.6-pro",
+   "rank": 11,
+   "latency_p50": 99.36219599997997,
+   "latency_p95": 173.7935549999854,
+   "wer": 2.05123671006388,
+   "samples": 6381
+  },
+  {
+   "provider": "deepgram",
+   "model": "flux-general-en",
+   "rank": 12,
+   "latency_p50": 99.38313099996599,
+   "latency_p95": 167.2421410000009,
+   "wer": 5.621279981142083,
+   "samples": 6381
+  },
+  {
+   "provider": "deepgram",
+   "model": "flux-general-multi",
+   "rank": 13,
+   "latency_p50": 100.47082600000223,
+   "latency_p95": 166.43593409995506,
+   "wer": 7.438923761530074,
+   "samples": 6379
+  },
+  {
+   "provider": "elevenlabs",
+   "model": "scribe_v2_realtime",
+   "rank": 14,
+   "latency_p50": 105.96626300017142,
+   "latency_p95": 165.562980999908,
+   "wer": 4.25925243969803,
+   "samples": 6383
+  },
+  {
+   "provider": "baseten",
+   "model": "whisper-large-v3",
+   "rank": 15,
+   "latency_p50": 113.35162399973697,
+   "latency_p95": 257.07414139999537,
+   "wer": 4.221555363409796,
+   "samples": 2735
+  },
+  {
+   "provider": "cartesia",
+   "model": "ink-2",
+   "rank": 16,
+   "latency_p50": 134.86858799951662,
+   "latency_p95": 182.48962350003396,
+   "wer": 3.265336180867516,
+   "samples": 6383
+  },
+  {
+   "provider": "xai",
+   "model": "grok-stt",
+   "rank": 17,
+   "latency_p50": 152.1995340000224,
+   "latency_p95": 236.41360795000134,
+   "wer": 3.922767071437513,
+   "samples": 6384
+  },
+  {
+   "provider": "smallest",
+   "model": "pulse",
+   "rank": 18,
+   "latency_p50": 186.78608299993016,
+   "latency_p95": 267.0111577998822,
+   "wer": 4.440680462478827,
+   "samples": 6383
+  },
+  {
+   "provider": "reson8",
+   "model": "realtime",
+   "rank": 19,
+   "latency_p50": 187.63918300000347,
+   "latency_p95": 261.35495354998227,
+   "wer": 2.6134597966081725,
+   "samples": 6384
+  },
+  {
+   "provider": "speechmatics",
+   "model": "linden-1",
+   "rank": 20,
+   "latency_p50": 222.95781750003263,
+   "latency_p95": 278.59086359987674,
+   "wer": 3.5515716258223624,
+   "samples": 6364
+  },
+  {
+   "provider": "gemini",
+   "model": "gemini-3.5-transcribe-live",
+   "rank": 21,
+   "latency_p50": 277.85081799999386,
+   "latency_p95": 386.5083562000439,
+   "wer": 2.7642216397799846,
+   "samples": 6357
+  },
+  {
+   "provider": "gradium",
+   "model": "default",
+   "rank": 22,
+   "latency_p50": 298.42047250001525,
+   "latency_p95": 415.08392455000705,
+   "wer": 7.067775510655068,
+   "samples": 6382
+  },
+  {
+   "provider": "guava",
+   "model": "daytona-stt",
+   "rank": 23,
+   "latency_p50": 331.6971199999221,
+   "latency_p95": 464.42945099993113,
+   "wer": 4.555273095969318,
+   "samples": 3166
+  },
+  {
+   "provider": "gladia",
+   "model": "solaria-1",
+   "rank": 24,
+   "latency_p50": 337.33560000001626,
+   "latency_p95": 630.33849749988,
+   "wer": 6.012555150869089,
+   "samples": 6347
+  },
+  {
+   "provider": "mistral",
+   "model": "voxtral-mini-transcribe-realtime-2602",
+   "rank": 25,
+   "latency_p50": 340.98087299990175,
+   "latency_p95": 779.2648424999213,
+   "wer": 5.500702558444376,
+   "samples": 5011
+  },
+  {
+   "provider": "openai",
+   "model": "gpt-realtime-whisper",
+   "rank": 26,
+   "latency_p50": 555.8321449999968,
+   "latency_p95": 855.279601749975,
+   "wer": 4.097593336527476,
+   "samples": 6378
+  },
+  {
+   "provider": "google",
+   "model": "chirp_2",
+   "rank": 27,
+   "latency_p50": 807.3268030000298,
+   "latency_p95": 1448.0147238999753,
+   "wer": 3.9031827991838597,
+   "samples": 6382
+  },
+  {
+   "provider": "google",
+   "model": "chirp_3",
+   "rank": 28,
+   "latency_p50": 810.6789905000018,
+   "latency_p95": 1681.03817150006,
+   "wer": 3.255648986950803,
+   "samples": 6366
+  },
+  {
+   "provider": "assemblyai",
+   "model": "universal-streaming",
+   "rank": 29,
+   "latency_p50": null,
+   "latency_p95": null,
+   "wer": 5.755178185625696,
+   "samples": 0
+  },
+  {
+   "provider": "together",
+   "model": "nemotron-3.5-asr-streaming-0.6b",
+   "rank": 30,
+   "latency_p50": null,
+   "latency_p95": null,
+   "wer": 18.181818181818183,
+   "samples": 0
+  }
+ ],
+ "flags": [
+  {
+   "row": "together whisper-large-v3",
+   "rank": 1,
+   "why": "1 sample(s) vs a typical 6381"
+  },
+  {
+   "row": "together whisper-large-v3",
+   "rank": 1,
+   "why": "median latency of exactly 0 ms"
+  },
+  {
+   "row": "index winner \"lowest_median_latency\"",
+   "why": "together whisper-large-v3 rests on 1 sample(s)"
+  },
+  {
+   "row": "sync",
+   "why": "last run status PARTIAL"
+  },
+  {
+   "row": "sync",
+   "why": "data last synced 31 days ago, index says updated 2026-12-08"
+  }
+ ],
+ "frontier": [
+  "assemblyai universal-3.6-pro",
+  "baseten qwen3-asr-1.7b",
+  "reson8 realtime-global"
+ ],
+ "winners_with_min_samples": {
+  "lowest_median_latency": {
+   "provider": "baseten",
+   "model": "qwen3-asr-1.7b",
+   "rank": 2,
+   "latency_p50": 20.618521000054457,
+   "latency_p95": 112.8980849998098,
+   "wer": 2.770390718606622,
+   "samples": 3191
+  },
+  "lowest_word_error_rate": {
+   "provider": "assemblyai",
+   "model": "universal-3.6-pro",
+   "rank": 11,
+   "latency_p50": 99.36219599997997,
+   "latency_p95": 173.7935549999854,
+   "wer": 2.05123671006388,
+   "samples": 6381
+  }
+ },
+ "winners_in_api_index": {
+  "lowest_median_latency": {
+   "provider": "together",
+   "model": "whisper-large-v3",
+   "metric": "TTFS",
+   "median_ms": 0
+  },
+  "lowest_word_error_rate": {
+   "provider": "assemblyai",
+   "model": "universal-3.6-pro",
+   "wer_percent": 2.05123671006388
+  }
+ }
+}
